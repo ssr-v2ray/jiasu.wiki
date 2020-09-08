@@ -2,6 +2,4 @@
 
 下载地址：[免费下载](http://vipviptv.com/share.html?channel=s3)
 
-电脑pc端：[电脑pc端](https://sm11.zyns.com/)
-
 仅供学习交流使用!
